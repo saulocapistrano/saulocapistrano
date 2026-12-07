@@ -1,35 +1,41 @@
-### **👋 Hi, I’m @saulocapistrano (Saulo Capistrano)**  
-Backend Developer specializing in **Java** and **Spring Framework**, with a focus on building scalable, high-performance **RESTful APIs** and **microservices architectures**.  
+### Hi, I'm Saulo Capistrano 👋
 
-### **👀 Interests**  
-- Backend development with **Java**, **Spring Boot**, and **Node.js**.  
-- Projects involving **microservices**, **system integration**, and **software engineering best practices**.  
-- Scalable solutions using **Docker**, **Kubernetes**, **RabbitMQ**, and **Kafka**.  
-- Relational databases (**PostgreSQL**, **MySQL**) and NoSQL (**MongoDB**, **DynamoDB**).  
-- Deployment and management of applications on **AWS** (EC2, S3, RDS) and **CI/CD pipeline** automation with **Jenkins**.  
+**Software Architect and Senior Backend Engineer** working with **Java** and **Spring**. I design and build backend systems for the public sector: modular architectures, API-first contracts, and services that have to be secure, auditable, and easy to hand over to another team.
 
-### **🌱 Currently**  
-- Developing **RESTful APIs** with **Java 17** and **Spring Boot** for government systems and volunteer projects.  
-- Exploring advanced topics in **microservices**, **security (JWT, OAuth2)**, and **asynchronous communication** with **Kafka** and **RabbitMQ**.  
-- Deepening knowledge in **distributed systems architecture** and **performance optimization**.  
+### What I work on
 
-### **💞️ Collaboration**  
-- Looking to collaborate on open-source projects or initiatives involving **Java**, **Spring Boot**, **Node.js**, and **microservices**.  
-- Interested in contributing to solutions that positively impact society, such as **sustainable technology** or **public management** projects.  
+- **Architecture:** modular monoliths with **Spring Modulith**, hexagonal architecture, microservices where they pay off, and Architecture Decision Records (ADRs) for every structural choice.
+- **APIs:** contract-first REST with **OpenAPI 3.1**, Problem Details (RFC 9457) for errors, idempotency, and contract tests that fail the build when the code drifts from the spec.
+- **Security and identity:** OAuth2 / OpenID Connect with **Keycloak**, JWT resource servers, the BFF pattern for web frontends, and privacy by design (Brazil's LGPD).
+- **Data:** **PostgreSQL** with **Liquibase** migrations (expand and contract), schema per module, plus **MongoDB** and **Redis**.
+- **Messaging and events:** **Kafka**, **RabbitMQ**, and domain events with the transactional outbox.
+- **Quality:** **Testcontainers**, **ArchUnit**, and architecture rules enforced in CI.
+- **Delivery:** **Docker**, **Kubernetes**, **GitHub Actions**, portable deployments, and observability with **Micrometer**.
+- **AI-assisted development:** I use coding agents as part of my workflow, with architecture, review, and tests kept firmly in human hands.
 
-### **📫 How to Reach Me**  
-- **Email**: saulocapistrano@gmail.com  
-- **Phone**: +55 85 99776-6128  
-- **LinkedIn**: [Saulo Capistrano](https://www.linkedin.com/in/saulo-capistrano-software-analyst/)  
+### Currently
 
-### **Technical Skills**  
-- **Languages**: Java, JavaScript (Node.js), SQL  
-- **Frameworks**: Spring Boot, Spring Cloud, Hibernate, NestJS  
-- **Tools**: Docker, Kubernetes, Jenkins, Kafka, RabbitMQ  
-- **Databases**: PostgreSQL, MySQL, MongoDB, DynamoDB  
-- **Cloud**: AWS (EC2, S3, RDS), Heroku  
+- Building a **public-health compliance platform**: Java 21, Spring Boot 4, Spring Modulith, Keycloak, PostgreSQL, and a Next.js frontend following Brazil's federal government design system (gov.br DS).
+- Running a performance lab on **Finguard**, a payments and risk-scoring playground: load testing, JVM garbage collector and profiling experiments, virtual threads, and real-time streaming with Kafka.
+- Master's research at the **Federal University of Ceará (UFC)** on multi-agent systems.
 
-<!---
-saulocapistrano/saulocapistrano is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### Tech stack
+
+- **Languages:** Java, TypeScript, JavaScript (Node.js), SQL
+- **Backend:** Spring Boot, Spring Modulith, Spring Security, Spring Data JPA, Hibernate, Node.js (Fastify)
+- **Frontend:** Next.js, React, Tailwind CSS
+- **Messaging:** Kafka, RabbitMQ
+- **Databases:** PostgreSQL, MySQL, Oracle, MongoDB, Redis
+- **Identity:** Keycloak, OAuth2, OpenID Connect
+- **DevOps:** Docker, Kubernetes, GitHub Actions, Jenkins, AWS (EC2, S3, RDS)
+- **Testing:** JUnit 5, Testcontainers, ArchUnit, Gatling
+
+### Open to
+
+- Backend and architecture roles, including remote and international positions.
+- Projects with real public impact, especially in government and healthcare.
+
+### Contact
+
+- **LinkedIn:** [Saulo Capistrano](https://www.linkedin.com/in/saulo-capistrano-software-analyst/)
+- **Email:** saulocapistrano@gmail.com
